@@ -1,9 +1,11 @@
-## For Mac 
+## For Mac User
+
+### Create a command to open Sublime from Terminal
 Let's create a shortcut so we can launch Sublime Text from the command-line:
     
     $ ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/sub
 
-## Preferences
+### Preferences
 This is an example of User Settings for a basic development but please feel free to modify or update as per your choice. This is the setting that i am using.
 
     {
