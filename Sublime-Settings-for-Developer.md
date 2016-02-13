@@ -1,57 +1,7 @@
-## For Mac User
+## Packages
 
-### Create a command to open Sublime from Terminal
-Let's create a shortcut so we can launch Sublime Text from the command-line:
-    
-    $ ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/sub
+### Install Package Control
 
-### Preferences
-This is an example of User Settings for a basic development but please feel free to modify or update as per your choice. This is the setting that i am using.
+The simplest method of installation is through the Sublime Text console. The console is accessed via View > Show Console menu. Once open, paste the appropriate Python code for your version of Sublime Text into the console.
 
-    {
-    "auto_complete_delay": 5,
-    "auto_complete_selector": "source, text",
-    "create_window_at_startup": false,
-	"folder_exclude_patterns":
-	[
-		".svn",
-		".git",
-		".DS_Store",
-		"__pycache__",
-		"*.pyc",
-		"*.pyo",
-		"*.exe",
-		"*.dll",
-		"*.obj",
-		"*.o",
-		"*.a",
-		"*.lib",
-		"*.so",
-		"*.dylib",
-		"*.ncb",
-		"*.sdf",
-		"*.suo",
-		"*.pdb",
-		"*.idb",
-		".DS_Store",
-		"*.psd"
-	],
-    "font_face": "Monaco",
-	"font_size": 13,
-	"ignored_packages":
-	[
-        "Markdown",
-		"Vintage"
-	],
-	"open_files_in_new_window": false,
-	"rulers":
-	[
-		80
-	],
-    "draw_white_space": "all",
-	"trailing_spaces_save_after_trim": true,
-	"translate_tabs_to_spaces": true,
-	"trim_trailing_white_space_on_save": true,
-	"word_wrap": true,
-
-    }
+    import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330c659d4bb41d3bdf022e94cab3cd0'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://sublime.wbond.net/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)
