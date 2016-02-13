@@ -8,7 +8,7 @@
 In terminal use 'sub' command to open sublime.
 
 ## User Preferences
-This is an example of User Settings for a basic development but please feel free to modify or update as per your choice. I am using following settings
+This is an example of User Settings for a basic development but please feel free to modify or update as per your choice. I am using following settings.
 
     {
     "auto_complete_delay": 5,
